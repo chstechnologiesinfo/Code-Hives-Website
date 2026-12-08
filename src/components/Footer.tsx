@@ -1,5 +1,3 @@
-import chsEmblem from '../assets/images/chs-emblem.jpg';
-
 interface FooterProps {
   onApplyClick: (defaultCourse?: string) => void;
 }
@@ -18,18 +16,6 @@ export function Footer({ onApplyClick }: FooterProps) {
                 marginBottom: 16,
               }}
             >
-              <img
-                src={chsEmblem}
-                alt="CHS Emblem"
-                style={{
-                  height: 42,
-                  width: 42,
-                  objectFit: 'contain',
-                  background: '#ffffff',
-                  padding: 3,
-                  borderRadius: 8,
-                }}
-              />
               <span className="brand-wordmark brand-wordmark--dark">
                 <span className="brand-wordmark-code">Code</span>
                 <span className="brand-wordmark-colon">:</span>

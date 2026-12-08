@@ -1,5 +1,4 @@
 import { ShieldCheck, ExternalLink } from 'lucide-react';
-import chsEmblem from '../assets/images/chs-emblem.jpg';
 
 interface CertificationSectionProps {
   onApplyClick: (defaultCourse?: string) => void;
@@ -50,16 +49,6 @@ export function CertificationSection({
               }}
             >
               <div style={{ display: 'inline-flex', alignItems: 'center', gap: 8 }}>
-                <img
-                  src={chsEmblem}
-                  alt="CHS Emblem"
-                  style={{
-                    height: 32,
-                    width: 32,
-                    objectFit: 'contain',
-                    borderRadius: 6,
-                  }}
-                />
                 <span className="brand-wordmark" style={{ fontSize: '1.2rem' }}>
                   <span className="brand-wordmark-code">Code</span>
                   <span className="brand-wordmark-colon">:</span>

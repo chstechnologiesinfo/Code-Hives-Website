@@ -1,6 +1,5 @@
 import { useState } from 'react';
 import { Menu, X, ArrowRight } from 'lucide-react';
-import chsEmblem from '../assets/images/chs-emblem.jpg';
 
 interface NavbarProps {
   onApplyClick: (defaultCourse?: string) => void;
@@ -32,16 +31,6 @@ export function Navbar({ onApplyClick }: NavbarProps) {
             window.scrollTo({ top: 0, behavior: 'smooth' });
           }}
         >
-          <img
-            src={chsEmblem}
-            alt="CHS Emblem"
-            style={{
-              height: 40,
-              width: 40,
-              objectFit: 'contain',
-              borderRadius: 8,
-            }}
-          />
           <span className="brand-wordmark">
             <span className="brand-wordmark-code">Code</span>
             <span className="brand-wordmark-colon">:</span>
