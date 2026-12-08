@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 110" width="840" height="220" role="img" aria-label="Code:Hives">
+  <defs>
+    <filter id="pillShadow" x="-10%" y="-10%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#e31317" flood-opacity="0.35" />
+    </filter>
+  </defs>
+  <rect x="205" y="18" width="192" height="74" rx="16" fill="#e31317" filter="url(#pillShadow)" />
+  <text
+    x="22"
+    y="74"
+    font-family="'Space Grotesk', 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif"
+    font-size="60"
+    font-weight="700"
+    letter-spacing="-2.4"
+    fill="#0f172a"
+  >Code</text>
+  <text
+    x="177"
+    y="72"
+    font-family="'Space Grotesk', 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif"
+    font-size="60"
+    font-weight="800"
+    fill="#e31317"
+  >:</text>
+  <text
+    x="301"
+    y="74"
+    text-anchor="middle"
+    font-family="'Space Grotesk', 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif"
+    font-size="58"
+    font-weight="700"
+    letter-spacing="-1.8"
+    fill="#ffffff"
+  >Hives</text>
+</svg>
